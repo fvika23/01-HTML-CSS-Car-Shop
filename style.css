@@ -1,0 +1,50 @@
+header {
+    background-color:  rgb(203, 203, 239);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+header ul {
+    padding: 0;
+    margin: 0;
+}
+
+header li {
+    display: inline;
+    margin-right: 15px;
+}
+
+main {
+   background-color:  rgb(221, 249, 221);
+    margin-top: 20px;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+}
+
+article {
+    background-color:  rgb(230, 230, 238);
+    margin-bottom: 30px;
+    padding: 15px;
+}
+
+section {
+    border-top: 1px solid rgb(213, 213, 213);
+    padding: 5px 0;
+}
+
+
+address {
+    display: flex;
+    justify-content: space-between;
+    font-style: normal;
+}
+
+footer {
+    background-color:  rgb(203, 203, 239);
+    margin-top: 20px;
+    padding: 15px;
+}
